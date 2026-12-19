@@ -5,7 +5,7 @@
 - BANKTO INTELL™ — Financial intelligence embedded in every account.
 - BANKTO CORE™ — The financial operating infrastructure powering every product.
 - BANKTO PAYMENT GATEWAY™ — Intelligent commercial payment infrastructure.
-- BANKTO ATM GRID™ — Physical financial network infrastructure.
+- BANKTO PAYFI GRID™ — Physical financial network infrastructure (PAYFI NODES™ connected access locations and PAYFI KIOSKS™ intelligent terminals; existing `atm_grid` technical identifiers unchanged).
 - BANKTO MCOR™ — Merchant financial services.
 - BANKTO UBOS™ — Unified banking operations and treasury management.
 
